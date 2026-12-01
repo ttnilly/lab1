@@ -22,7 +22,7 @@ public class ConsoleMenu {
 
         while (running) {
 
-            System.out.println("\n===== СЛУЖБА ДОСТАВКИ =====");
+            System.out.println("\nСЛУЖБА ДОСТАВКИ");
             System.out.println("1. Создать заказ");
             System.out.println("2. Показать все заказы");
             System.out.println("3. Выбрать способ доставки");
@@ -68,7 +68,7 @@ public class ConsoleMenu {
 
     private void createOrder() {
 
-        System.out.println("\n=== СОЗДАНИЕ ЗАКАЗА ===");
+        System.out.println("\nСОЗДАНИЕ ЗАКАЗА");
 
         String name = readText("Введите имя клиента: ");
 
@@ -150,7 +150,7 @@ public class ConsoleMenu {
 
     private void showOrders() {
 
-        System.out.println("\n=== СПИСОК ЗАКАЗОВ ===");
+        System.out.println("\nСПИСОК ЗАКАЗОВ");
 
         if (orderService.getAllOrders().isEmpty()) {
             System.out.println("Заказов пока нет.");
@@ -184,7 +184,7 @@ public class ConsoleMenu {
 
     private void chooseDelivery() {
 
-        System.out.println("\n=== ВЫБОР ДОСТАВКИ ===");
+        System.out.println("\nВЫБОР ДОСТАВКИ");
 
         System.out.print("Введите номер заказа: ");
         int orderId = readInt();
@@ -247,7 +247,7 @@ public class ConsoleMenu {
 
     private void assignCourier() {
 
-        System.out.println("\n=== НАЗНАЧЕНИЕ КУРЬЕРА ===");
+        System.out.println("\nНАЗНАЧЕНИЕ КУРЬЕРА");
 
         System.out.print("Введите номер заказа: ");
         int orderId = readInt();
@@ -294,7 +294,7 @@ public class ConsoleMenu {
 
     private void changeOrderStatus() {
 
-        System.out.println("\n=== ИЗМЕНЕНИЕ СТАТУСА ===");
+        System.out.println("\nИЗМЕНЕНИЕ СТАТУСА");
 
         System.out.print("Введите номер заказа: ");
         int orderId = readInt();
