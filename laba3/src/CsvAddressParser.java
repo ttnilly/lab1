@@ -6,10 +6,6 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Читает справочник в формате CSV.
- * Формат строки: "город";"улица";дом;этаж (разделитель - точка с запятой).
- */
 public class CsvAddressParser implements AddressParser {
 
     @Override

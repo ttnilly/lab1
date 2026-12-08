@@ -3,9 +3,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Scanner;
 
-/**
- * Взаимодействие с пользователем: ввод пути, запуск обработки, вывод результата.
- */
+
 public class ConsoleApp {
     private static final String EXIT_COMMAND = "exit";
 

@@ -1,8 +1,4 @@
-/**
- * Выбирает нужный парсер по расширению файла.
- * Чтобы добавить новый формат, достаточно написать новый парсер
- * и добавить одну строку сюда.
- */
+
 public class ParserFactory {
 
     public AddressParser createParser(String path) {

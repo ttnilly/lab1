@@ -7,11 +7,7 @@ import java.nio.file.Paths;
 import java.util.ArrayList;
 import java.util.List;
 
-/**
- * Читает справочник в формате XML.
- * Каждая запись выглядит так: <item city="..." street="..." house="..." floor="..." />
- * Используется StAX - он читает файл по частям и работает быстро.
- */
+
 public class XmlAddressParser implements AddressParser {
 
     @Override

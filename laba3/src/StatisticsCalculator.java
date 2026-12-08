@@ -3,10 +3,6 @@ import java.util.List;
 import java.util.Map;
 import java.util.TreeMap;
 
-/**
- * Считает статистику по списку адресов.
- * Используются HashMap - они работают намного быстрее, чем поиск по списку.
- */
 public class StatisticsCalculator {
     private static final int MAX_FLOOR = 5;
 

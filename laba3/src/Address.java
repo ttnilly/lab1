@@ -1,10 +1,5 @@
 import java.util.Objects;
 
-/**
- * Модель одной записи справочника: город, улица, дом, этаж.
- * Два адреса считаются одинаковыми, если совпадают все четыре поля.
- * Поэтому Address можно использовать как ключ в HashMap.
- */
 public class Address {
     private final String city;
     private final String street;
